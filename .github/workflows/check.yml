@@ -23,7 +23,7 @@ on:
         required: false
         default: '25'
   schedule:
-    - cron: '0 * * * *'      # ← 改这一行
+    - cron: '17 * * * *'      # ← 改这一行
 
 permissions:
   contents: read
